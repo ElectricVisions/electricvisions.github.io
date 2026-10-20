@@ -5,7 +5,7 @@ root = "./public"
 log-level = "info"
 
 # Custom error pages
-page404 = "./404.html"
+page404 = "./public/404.html"
 
 # Disable directory listing
 directory-listing = false
